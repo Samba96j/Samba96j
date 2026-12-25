@@ -20,9 +20,11 @@ Formateur informatique — Rufisque / Dakar, Sénégal.
 | Projet | Description | Technologies |
 |---|---|---|
 | [data-quality-poc](https://github.com/Samba96j/data-quality-poc) | Nettoyage/validation de données clients, analyse métier, appel API LLM (Gemini) et serveur MCP minimal | Python, pandas, API REST, Gemini, FastMCP |
+| [edunotes-sn](https://github.com/Samba96j/edunotes-sn) | Application web de gestion des élèves et notes avec moyennes automatiques | Python, Flask, SQLite, HTML/CSS |
+| [quizia-sn](https://github.com/Samba96j/quizia-sn) | Générateur de QCM pédagogiques via Google Gemini, export HTML imprimable | Python, API Gemini, LLM, HTML/CSS |
 | [book-management-app](https://github.com/Samba96j/book-management-app) | Application full-stack de gestion de livres | React, Node.js, JavaScript |
 | [App-gestion-paiement](https://github.com/Samba96j/App-gestion-paiement) | Application desktop de gestion des paiements scolaires | Python, PyQt5, SQLite, Matplotlib |
-| [site-apprentissage](https://github.com/Samba96j/site-apprentissage) | Plateforme pédagogique statique de cours et exercices | HTML, CSS, JavaScript, Bootstrap |
+| [site-apprentissage](https://github.com/Samba96j/site-apprentissage) | Plateforme pédagogique statique de cours et exercices | HTML,CSS, JavaScript, Bootstrap |
 | [ExoticaTravels](https://github.com/Samba96j/ExoticaTravels) | Projet applicatif Java | Java |
 | [gestion-ecole](https://github.com/Samba96j/gestion-ecole) | Gestion scolaire simple avec base SQLite | Python, SQLite |
 

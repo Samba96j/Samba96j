@@ -1,23 +1,33 @@
-# Bonjour, je suis Samba96j 👋
+# Salut, je suis Samba Coumba Ba 👋
 
-Développeur passionné par la création de projets utiles et l'apprentissage continu.
+**Développeur Informatique · Python / Java / JavaScript · Data & Automatisation**  
+Formateur informatique — Rufisque / Dakar, Sénégal.
 
-## À propos
+- 🔭 Projet phare : [data-quality-poc](https://github.com/Samba96j/data-quality-poc) — nettoyage/validation de données, agent IA (Gemini API) et serveur MCP.
+- 🌱 En apprentissage actif : agents IA, LLM, protocole MCP, architectures full-stack.
+- 💬 Langues : Français (courant), Anglais (professionnel), Wolof (courant).
+- 📫 Me contacter : bas204267@gmail.com · +221 77 157 23 10
 
-- 💻 J'aime concevoir, développer et améliorer des applications
-- 🌱 Toujours ouvert à apprendre de nouvelles technologies
-- 🤝 Disponible pour échanger autour de projets intéressants
+## 🛠️ Compétences
 
-## Technologies
+**Langages :** Python, Java, JavaScript, SQL, HTML/CSS  
+**Frameworks / outils :** Spring Boot, React, Node.js, PyQt5, Bootstrap, Git/GitHub, Linux  
+**Data & IA :** pandas, nettoyage/validation de données, Machine Learning, API REST, Google Gemini, FastMCP  
+**Bureautique :** Word, Excel, PowerPoint, Access
 
-- Git & GitHub
-- Développement logiciel
-- Nouvelles technologies et outils open source
+## 📌 Projets sélectionnés
 
-## Me contacter
+| Projet | Description | Technologies |
+|---|---|---|
+| [data-quality-poc](https://github.com/Samba96j/data-quality-poc) | Nettoyage/validation de données clients, analyse métier, appel API LLM (Gemini) et serveur MCP minimal | Python, pandas, API REST, Gemini, FastMCP |
+| [book-management-app](https://github.com/Samba96j/book-management-app) | Application full-stack de gestion de livres | React, Node.js, JavaScript |
+| [App-gestion-paiement](https://github.com/Samba96j/App-gestion-paiement) | Application desktop de gestion des paiements scolaires | Python, PyQt5, SQLite, Matplotlib |
+| [site-apprentissage](https://github.com/Samba96j/site-apprentissage) | Plateforme pédagogique statique de cours et exercices | HTML, CSS, JavaScript, Bootstrap |
+| [ExoticaTravels](https://github.com/Samba96j/ExoticaTravels) | Projet applicatif Java | Java |
+| [gestion-ecole](https://github.com/Samba96j/gestion-ecole) | Gestion scolaire simple avec base SQLite | Python, SQLite |
 
-- GitHub : [@Samba96j](https://github.com/Samba96j)
+## 🎓 Formation
 
----
-
-✨ *Ce profil est régulièrement mis à jour.*
+- **Attestation de réussite Licence 2 (L2) — Licence Professionnelle en Génie Logiciel**, NIIT Dakar, 2023–2024 (BAC+2 validé, 120 ECTS, niveau BTS/DUT).
+- Certifications FORCE-N : Intelligence Artificielle, Développement Logiciel Java, Développement Mobile.
+- Autorisation d’enseigner N° 1068 — Inspection d’Académie de Rufisque.
